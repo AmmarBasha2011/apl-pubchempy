@@ -1,20 +1,20 @@
 {
-  "name": "pubchempy",
-  "package": "PubChemPy",
-  "version": "1.0.0",
-  "title": "مكتبة pubchempy — مكتبة pubchempy للغة APL للغة APL",
-  "description": "مكتبة pubchempy للغة APL. كلمات عربية للغة APL تلف حزمة pubchempy.",
-  "entry": "pubchempy_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "PubChemPy"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "pubchempy"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-pubchempy"
+ "name": "pubchempy",
+ "package": "PubChemPy",
+ "version": "1.0.0",
+ "title": "مكتبة pubchempy للغة APL",
+ "description": "مكتبة pubchempy للغة APL. كلمات عربية للغة APL تلف حزمة pubchempy.",
+ "entry": "pubchempy_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "PubChemPy"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "pubchempy"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-pubchempy"
 }
