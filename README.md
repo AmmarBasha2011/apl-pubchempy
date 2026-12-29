@@ -1,3 +1,5 @@
+Last updated: 2026-12-04
+
 # مكتبة pubchempy للغة APL
 
 مكتبة pubchempy للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `pubchempy`.
